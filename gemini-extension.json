@@ -1,0 +1,14 @@
+{
+  "name": "graphly",
+  "version": "1.0.0",
+  "description": "Create and edit architecture diagrams, flowcharts, UML, planning boards, and clickable wireframe prototypes in Graphly over MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "graphly": {
+      "httpUrl": "https://graphly.click/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
